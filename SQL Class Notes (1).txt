@@ -1,0 +1,84 @@
+Database Testing: 
+
+Database: Where we store data 
+Data: Raw facts
+Information: Formatted data
+
+NameHarish
+AddressHyd
+
+In database, the data is stored in tables
+SQL: Structured Query Language
+To communicate with database server
+Query: Sending the instruction to perform some operation 
+Command: Specific instuction what exactly the server has to perform
+Database servers: SQL Server, Oracle, DB2, Teradata, MangoDB, MySQL...
+
+Commands: 
+Create
+Alter
+Drop
+Truncate
+Insert
+Update
+Delete
+Select
+Grant
+Revoke
+Deny
+Commit
+Rollback
+SavePoint
+Object: Database, Table, StoredProcedure, View, Trigger, Cursor, Indexer...
+Create: Used to create a database object
+Creating a database:
+Syntax: create database database_name
+Ex: create database quality_thought
+Note: Do not use space/dot in object definitions
+Note: In SQL Qeury, the first word is always a command
+
+Creating a table: 
+Table Definition: Table_Name, Column_Name, Datatype, Constraint
+Every column must have a datatype
+Datatype: It defines the type of data allowed in the column
+
+Int(Integer) -> Number(Whole numbers either positive/negative)
+Char(N)(Character) -> Allows alphanumerics and special symbols
+Varchar(N)(Variable Character) -> Allows alphanumerics and special symbols
+N -> Represents maximum number of characters allowed in the column
+Char(10) -> Allows maximum of 10 characters in the column
+Sai - 3 characters - It occupies 10 characters memory
+Varchar(10) -> Allows maximum of 10 characters in the column
+Sai - 3 characters - It occupies only 3 characters memory and frees up the remaining characters memory
+
+Mobile_Number(13) (mandatory to have 13 characters)
+Char/varchar -> 
+
+Char(13) - +919898989898 -> 13 characters memory
+varchar(13) +919898989898 -> 13 characters memory
+Which datatype gives better performance
+
+Creating a table: 
+Syntax: create table table_name (col1_name datatype, col2_name datatype,...,colN_name datatype)
+Ex: create table user_info (id int, Name varchar(30), City varchar(30))
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
